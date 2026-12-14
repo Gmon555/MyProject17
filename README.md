@@ -1,2 +1,11 @@
-# MyProject17
+# MyProject17-Zombie wave survival 
+
+Target System Requirements:
+Intel Core i5-12600K
+AMD Radeon RX 7800 XT
+G.Skill Trident Z 128GB DDR5-6400
+Windows 11 OS
+
+Download Size: 9GB
+
 
