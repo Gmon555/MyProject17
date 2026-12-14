@@ -1,4 +1,4 @@
-# MyProject17-Zobie wave survival 
+# MyProject17-Zombie wave survival 
 
 Target System Requirements:
 Intel Core i5-12600K
